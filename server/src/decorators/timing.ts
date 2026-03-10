@@ -14,11 +14,11 @@ export function timingDecorator(
     try {
       const result = await originalMethod.apply(this, args);
       const elapsed = Date.now() - start;
-      console.log(`[TimingDecorator] ${propertyKey} executed in ${elapsed}ms`);
+      console.log(`[Timing] ${propertyKey} executed in ${elapsed}ms`);
       return result;
     } catch (error) {
       const elapsed = Date.now() - start;
-      console.error(`[TimingDecorator] ${propertyKey} failed after ${elapsed}ms`);
+      console.error(`[Timing] ${propertyKey} failed after ${elapsed}ms`);
       throw error;
     }
   };
