@@ -61,7 +61,7 @@ async function syncCharacters(): Promise<void> {
  */
 export function startCronJob(): void {
   // run every 12 hours: at minute 0 of hours 0 and 12
-  cron.schedule('* * * * *', () => {
+  cron.schedule('0 0,12 * * *', () => {
     syncCharacters();
   });
 
