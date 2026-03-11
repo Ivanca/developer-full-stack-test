@@ -1,0 +1,32 @@
+@import './assets/fonts/sofia/sofia-font.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+
+  body {
+    @apply bg-white text-gray-900 font-sans;
+    font-family: 'Sofia Pro', sans-serif;
+  }
+}
+
+@layer components {
+  .card-hover {
+    @apply transition-transform duration-200 hover:scale-105 hover:shadow-lg hover:shadow-blackish/20;
+  }
+
+  .status-dot {
+    @apply inline-block w-1 h-1 rounded-full;
+  }
+
+  .btn-primary {
+    @apply bg-blackish text-gray-900 font-semibold px-4 py-2 rounded-lg hover:bg-green-400 transition-colors;
+  }
+
+  .btn-secondary {
+    @apply bg-primary-100 text-gray-900 font-semibold px-4 py-2 rounded-lg hover:bg-primary-50 transition-colors;
+  }
+}
