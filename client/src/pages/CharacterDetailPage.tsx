@@ -49,7 +49,20 @@ const CharacterDetailPage: React.FC = () => {
     refetchQueries: [{ query: GET_CHARACTER, variables: { id } }],
   });
 
-  if (loading) return null;
+  if (loading) {
+    return (
+      <div className="p-6 animate-pulse">
+        <div className="flex items-start gap-5 mb-6">
+          <div className="w-[83px] h-[83px] bg-primary-600 rounded-xl flex-shrink-0" />
+          <div className="flex-1 space-y-3">
+            <div className="h-7 bg-primary-600 rounded w-1/2" />
+            <div className="h-4 bg-primary-600 rounded w-1/3" />
+            <div className="h-4 bg-primary-600 rounded w-1/4" />
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   if (error || !data?.character) {
     return (
