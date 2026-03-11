@@ -7,7 +7,7 @@ interface SortControlsProps {
 }
 
 const SortControls: React.FC<SortControlsProps> = ({ sortOrder, onChange }) => {
-  const isAsc = sortOrder === 'DESC';
+  const isAsc = sortOrder === 'ASC';
   return (
     <div className="flex items-center" data-testid="sort-controls">
       <button
