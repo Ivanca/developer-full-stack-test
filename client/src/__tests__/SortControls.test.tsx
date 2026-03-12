@@ -1,7 +1,7 @@
 import React from 'react';
 import { render, screen, fireEvent } from '@testing-library/react';
 import { describe, it, expect, vi } from 'vitest';
-import SortControls from '../components/sort-controls';
+import SortControls from '../components/SortControls';
 
 describe('SortControls', () => {
   it('renders both sort buttons', () => {
